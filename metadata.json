@@ -1,0 +1,6 @@
+{
+  "name": "Nepaling",
+  "description": "Premium phonetic Romanized-to-Nepali transliteration hub with advanced multilingual AI report translation, spellchecking, and document export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
